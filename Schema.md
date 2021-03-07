@@ -17,7 +17,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## Songs
+## songs
 
 |column name|data type|details|
 |-----------|---------|-------|
@@ -33,7 +33,7 @@
 * index on artist_id, unique: true
 * artist_id references users
 
-## Comments
+## comments
 
 |column name|data type|details|
 |-----------|---------|-------|

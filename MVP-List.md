@@ -1,4 +1,4 @@
-KloudClone, a SoundCloud clone, is an online audio distribution platform that allows users to publicly share music that can be viewed and liked by other users.
+KloudClone, a SoundCloud clone, is an online audio distribution platform that allows users to publicly share music that can be viewed and commented on by other users.
 
 ## 1. Hosting on Heroku ((03/--/2020))
 ## 2. New account creation, login, and guest/demo login (03/--/2020)

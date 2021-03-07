@@ -9,7 +9,7 @@ KloudClone, a SoundCloud clone, is an online audio distribution platform that al
 ## 4. Song CRUD (03/--/2020)
 * Users can upload their own songs to the website (create)
 * Users can listen to their songs and other users' songs (read)
-* Users can edit song titles and descriptions after upload (edit)
+* Users can edit song titles, album covers, and descriptions after upload (edit)
 * Users can delete their own uploaded songs (destroy)
 ## 5. Playing songs with progress bar with continuous play (03/--/2020)
 * Users can listen to a song in the player while continuing to navigate the website

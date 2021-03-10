@@ -28,6 +28,7 @@
                  genre: "Pop-punk"
                  description: "Just singin'"
                  img_url: "squirtle.com/image/squirtle_sings.jpg"
+                 created_at: 4/20/2008 8:30:52 AM
                }
             2: { id: 2
                  artist_id: 2
@@ -36,6 +37,7 @@
                  description: "A wonderful ode to the most powerful 
                                soldier"
                  img_url: "aot.com/image/mikasa.jpg"
+                 created_at: 8/4/2019 8:13:24 PM
                 }
             3: { id: 3
                  artist_id: 1
@@ -43,6 +45,7 @@
                  genre: "Ballad"
                  description: "For the cutest bear in the world"
                  img_url: "bears.com/images/brownbear.jpg"
+                 created_at: 1/1/2000 3:30:52 AM
                 }
             }
       

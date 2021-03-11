@@ -19,6 +19,7 @@
 * /:username/:songname
 > * SongInfo
 > * SongComponent
+> * CommentForm
 > * CommentIndex
 > > * CommentIndexItem
 

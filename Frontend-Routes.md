@@ -1,30 +1,30 @@
-* /
+### /
 > * Splash
 
-* /login
+### /login
 > * SessionForm
 
-* /signup
+### /signup
 > * SessionForm
 
-* /discover
+### /discover
 > * SongIndex
 > > * SongIndexItem
 
-* /:username
+### /:username
 > * ProfileInfo
 > * SongIndex
 > > * SongIndexItem 
 
-* /:username/:songname
+### /:username/:songname
 > * SongInfo
 > * SongComponent
 > * CommentForm
 > * CommentIndex
 > > * CommentIndexItem
 
-* /upload
+### /upload
 > * SongForm
 
-* /:username/:songname/edit
+### /:username/:songname/edit
 > * SongForm

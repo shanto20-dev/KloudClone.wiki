@@ -1,5 +1,7 @@
 ### /
+> * NavBar
 > * Splash
+> * MusicPlayer
 
 ### /login
 > * SessionForm

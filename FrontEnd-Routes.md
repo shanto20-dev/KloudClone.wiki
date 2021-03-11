@@ -25,5 +25,5 @@
 * /upload
 > * SongForm
 
-* /edit
+* /:username/:songname/edit
 > * SongForm

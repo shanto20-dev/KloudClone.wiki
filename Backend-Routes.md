@@ -6,6 +6,7 @@
 ## users
 * GET /api/users/:id - Display a user's page (SHOW page)
 * POST /api/users - Sign up a new user
+* PATCH /api/users/:id
 
 ## session
 * POST /api/session - Log in a user

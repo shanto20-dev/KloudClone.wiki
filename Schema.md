@@ -16,6 +16,9 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* has_many songs
+* has_many comments
+
 
 ## songs
 
@@ -32,6 +35,8 @@
 
 * index on artist_id, unique: true
 * artist_id references users
+* belongs_to artist (user)
+* has_many comments
 
 ## comments
 
@@ -48,3 +53,5 @@
 * index on song_id
 * author_id references users
 * song_id references songs
+* belongs_to author (user)
+* belongs_to song (song)

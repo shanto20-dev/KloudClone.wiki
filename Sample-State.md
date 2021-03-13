@@ -78,7 +78,7 @@
 
 
   session: {
-       current_userId: 2,
+       currentUserId: 2,
        songPlaying: true,
        currentSongId: 6,
        nextSongId: 7,
